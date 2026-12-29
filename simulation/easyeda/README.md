@@ -17,7 +17,3 @@ Use **EasyEDA Pro** (<https://pro.easyeda.com>, free). EasyEDA Standard does not
 | Inner layers | Layer 2 is a full GND plane, layer 3 a full +3V3 plane |
 
 
-
-## Order without importing
-
-`03_Electronic_Design/PCB/TCU_Gerbers.zip` can be uploaded to a manufacturer directly. To view it, use the EasyEDA or JLCPCB Gerber viewer. Read "Before you order" in the [main README](../../README.md) first.

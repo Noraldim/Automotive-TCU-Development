@@ -121,4 +121,4 @@ Set broker, APN and VIN as build flags, for example `-DTCU_MQTT_URI='"tcp://brok
 
 ## Before you use it in a car
 
-This is a demonstration, not a released product. Do not connect it to a vehicle on public roads. The update key `demo-ota-key-change-me` is public, and MQTT runs without encryption. The [architecture document](02_System_Architecture/System_Architecture.pdf), chapter 6, lists what must change.
+This is a demo, not a released product. have funnn
