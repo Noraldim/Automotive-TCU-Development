@@ -1,0 +1,13 @@
+ERC report (2026-12-29T18:09:07+0300, Encoding UTF8)
+
+***** Sheet /
+
+***** Sheet /Power supply/
+
+***** Sheet /Microcontroller and flash/
+
+***** Sheet /CAN interface/
+
+***** Sheet /LTE modem and GNSS/
+
+ ** ERC messages: 0  Errors 0  Warnings 0

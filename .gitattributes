@@ -1,0 +1,7 @@
+*.xlsx binary
+*.pdf binary
+*.wasm binary
+*.zip binary
+03_Electronic_Design/PCB/Gerbers/* linguist-generated
+03_Electronic_Design/KiCad/*.kicad_* linguist-generated
+simulation/wokwi/tcu_core.* linguist-generated

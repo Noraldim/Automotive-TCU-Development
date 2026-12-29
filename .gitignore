@@ -1,0 +1,26 @@
+# build output
+build/
+.pio/
+*.o
+*.elf
+*.map
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+venv/
+# runtime data
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.env
+# KiCad local state
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+~$*
+# editors
+.vscode/
+.idea/

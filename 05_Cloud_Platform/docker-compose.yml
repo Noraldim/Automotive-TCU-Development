@@ -1,0 +1,19 @@
+# docker compose up --build      dashboard on http://127.0.0.1:8000
+services:
+  broker:
+    image: eclipse-mosquitto:2
+    volumes: ["./Backend/mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro"]
+    ports: ["127.0.0.1:1883:1883"]
+  backend:
+    build: { context: ., dockerfile: Backend/Dockerfile }
+    environment:
+      TCU_DB: /data/tcu.db
+      TCU_MQTT_URL: mqtt://broker:1883
+      TCU_API_TOKEN: ${TCU_API_TOKEN:-}
+      TCU_DEVICE_TOKEN: ${TCU_DEVICE_TOKEN:-}
+      TCU_OTA_KEY: ${TCU_OTA_KEY:-demo-ota-key-change-me}
+    volumes: ["data:/data"]
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on: [broker]
+volumes:
+  data:

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TCU fleet dashboard</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>TCU fleet dashboard</h1>
+  <label>Vehicle <select id="vehicle"></select></label>
+  <label>Period <select id="period"><option value="5">5 minutes</option><option value="15" selected>15 minutes</option><option value="60">1 hour</option><option value="1440">1 day</option></select></label>
+  <span id="live" class="badge">connecting</span>
+</header>
+<p id="empty" hidden>No vehicle has reported yet. Start one with <code>make demo</code> or connect a TCU to the broker.</p>
+<main id="main" hidden>
+  <section class="tiles" id="tiles" aria-label="Current values"></section>
+  <section class="grid">
+    <article class="card"><h2>Speed <small>km/h</small></h2><div class="chart" id="speed"></div></article>
+    <article class="card"><h2>Supply voltage <small>V</small></h2><div class="chart" id="vbat"></div></article>
+    <article class="card"><h2>Route</h2><div class="chart" id="route"></div></article>
+    <article class="card"><h2>Fault memory</h2><div id="dtcs"></div></article>
+    <article class="card">
+      <h2>Remote diagnostics</h2>
+      <div class="row">
+        <select id="preset" aria-label="Diagnostic request">
+          <option value="22F195">Read software version</option>
+          <option value="22F190">Read VIN</option>
+          <option value="19022F">Read fault codes</option>
+          <option value="14FFFFFF">Clear fault memory</option>
+          <option value="22D001">Read supply voltage</option>
+          <option value="22D006">Read board temperature</option>
+          <option value="22D007">Read boot count</option>
+          <option value="">Other request</option>
+        </select>
+        <input id="uds" aria-label="UDS request in hex" value="22F195" spellcheck="false" maxlength="95">
+        <button id="send">Send</button>
+      </div>
+      <p id="answer" role="status">The request runs on the vehicle over MQTT.</p>
+    </article>
+    <article class="card">
+      <h2>Firmware update</h2>
+      <div class="row"><select id="fw" aria-label="Firmware version"></select><button id="ota">Install</button></div>
+      <p id="otastate" role="status"></p>
+    </article>
+    <article class="card wide"><h2>Events</h2><div id="events"></div></article>
+    <article class="card wide"><details><summary>Telemetry table</summary><div class="scroll" id="table"></div></details></article>
+  </section>
+</main>
+<div id="tip" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>

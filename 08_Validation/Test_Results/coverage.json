@@ -1,0 +1,104 @@
+{
+ "App/tcu_app.c": {
+  "lines": 243,
+  "lines_hit": 241,
+  "branches": 236,
+  "branches_hit": 207
+ },
+ "App/telemetry.c": {
+  "lines": 47,
+  "lines_hit": 47,
+  "branches": 22,
+  "branches_hit": 21
+ },
+ "CAN/can_manager.c": {
+  "lines": 46,
+  "lines_hit": 46,
+  "branches": 30,
+  "branches_hit": 28
+ },
+ "CAN/isotp.c": {
+  "lines": 95,
+  "lines_hit": 88,
+  "branches": 80,
+  "branches_hit": 56
+ },
+ "CAN/vehicle_can.c": {
+  "lines": 58,
+  "lines_hit": 58,
+  "branches": 38,
+  "branches_hit": 32
+ },
+ "Common/crc.c": {
+  "lines": 15,
+  "lines_hit": 15,
+  "branches": 10,
+  "branches_hit": 10
+ },
+ "Common/nvm.c": {
+  "lines": 37,
+  "lines_hit": 37,
+  "branches": 26,
+  "branches_hit": 22
+ },
+ "Common/sha256.c": {
+  "lines": 57,
+  "lines_hit": 57,
+  "branches": 26,
+  "branches_hit": 26
+ },
+ "Common/strbuf.c": {
+  "lines": 100,
+  "lines_hit": 99,
+  "branches": 84,
+  "branches_hit": 62
+ },
+ "Diagnostics/dtc.c": {
+  "lines": 64,
+  "lines_hit": 64,
+  "branches": 32,
+  "branches_hit": 31
+ },
+ "Diagnostics/uds.c": {
+  "lines": 188,
+  "lines_hit": 177,
+  "branches": 208,
+  "branches_hit": 141
+ },
+ "GNSS/gnss.c": {
+  "lines": 22,
+  "lines_hit": 22,
+  "branches": 26,
+  "branches_hit": 23
+ },
+ "GNSS/nmea.c": {
+  "lines": 100,
+  "lines_hit": 99,
+  "branches": 168,
+  "branches_hit": 120
+ },
+ "LTE/at_client.c": {
+  "lines": 104,
+  "lines_hit": 104,
+  "branches": 88,
+  "branches_hit": 77
+ },
+ "LTE/modem.c": {
+  "lines": 281,
+  "lines_hit": 274,
+  "branches": 301,
+  "branches_hit": 231
+ },
+ "OTA/boot_core.c": {
+  "lines": 84,
+  "lines_hit": 82,
+  "branches": 90,
+  "branches_hit": 72
+ },
+ "OTA/ota.c": {
+  "lines": 97,
+  "lines_hit": 95,
+  "branches": 107,
+  "branches_hit": 79
+ }
+}

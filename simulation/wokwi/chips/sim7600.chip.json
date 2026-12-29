@@ -1,0 +1,11 @@
+{
+  "name": "SIM7600 LTE + cloud",
+  "author": "Automotive TCU project",
+  "pins": ["VBAT", "GND", "PWRKEY", "RXD", "TXD", "STATUS"],
+  "controls": [
+    { "id": "network", "label": "Network 0 off, 1 on", "type": "range", "min": 0, "max": 1, "step": 1 },
+    { "id": "sim", "label": "SIM card 0 missing, 1 present", "type": "range", "min": 0, "max": 1, "step": 1 },
+    { "id": "csq", "label": "Signal quality (CSQ)", "type": "range", "min": 0, "max": 31, "step": 1 },
+    { "id": "command", "label": "Cloud command 1 VIN, 2 DTCs, 3 clear, 4 ping", "type": "range", "min": 0, "max": 4, "step": 1 }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "GNSS receiver",
+  "author": "Automotive TCU project",
+  "pins": ["VCC", "GND", "TX", "RX", "PPS"],
+  "controls": [
+    { "id": "speed", "label": "Speed (km/h)", "type": "range", "min": 0, "max": 250, "step": 1 },
+    { "id": "heading", "label": "Heading (deg)", "type": "range", "min": 0, "max": 359, "step": 1 },
+    { "id": "signal", "label": "Signal 0 receiver dead, 1 no fix, 2 fix", "type": "range", "min": 0, "max": 2, "step": 1 }
+  ]
+}

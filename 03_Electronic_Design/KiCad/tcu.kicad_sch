@@ -1,0 +1,167 @@
+(kicad_sch
+	(version 20250114)
+	(generator "tcu_gen_sch")
+	(generator_version "9.0")
+	(uuid "78cb06c3-edf3-511a-aff4-4a417bc2531d")
+	(paper "A4")
+	(title_block
+		(title "Automotive TCU - Overview")
+		(date "2026-12-29")
+		(rev "A1")
+		(company "Automotive TCU Development")
+		(comment 1 "Generated from tools/kicad/design.py")
+	)
+	(lib_symbols)
+	(text "Automotive Telematics Control Unit"
+		(exclude_from_sim no)
+		(at 25.4 27 0)
+		(effects
+			(font (size 5 5) (bold yes))
+			(justify left bottom)
+		)
+		(uuid "e0e0fcbf-f2ac-56c3-91df-3ec2e7fd630a")
+	)
+	(text "12 V input  >  protection  >  3.8 V modem rail, 5 V and 3.3 V always-on\nSTM32G431 with CAN FD, SIM7600 LTE modem and MAX-M10S GNSS"
+		(exclude_from_sim no)
+		(at 25.4 40 0)
+		(effects
+			(font (size 2.2 2.2))
+			(justify left bottom)
+		)
+		(uuid "4788acca-d4bd-5b2a-8a0d-dd8fd925a98b")
+	)
+	(sheet
+		(at 25.4 58.42)
+		(size 91.44 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.3) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "89b2bbf9-4a1b-58eb-a383-37b317cdd2b7")
+		(property "Sheetname" "Power supply"
+			(at 25.4 57.62 0)
+			(effects
+				(font (size 2.2 2.2))
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 25.4 89.7 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left top)
+			)
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 139.7 58.42)
+		(size 91.44 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.3) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "b864c5d6-7570-50f1-9fff-a0762399ecf8")
+		(property "Sheetname" "Microcontroller and flash"
+			(at 139.7 57.62 0)
+			(effects
+				(font (size 2.2 2.2))
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 139.7 89.7 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left top)
+			)
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 109.22)
+		(size 91.44 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.3) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "896e9e79-0434-57c7-a20d-d9da25620c01")
+		(property "Sheetname" "CAN interface"
+			(at 25.4 108.42 0)
+			(effects
+				(font (size 2.2 2.2))
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "can.kicad_sch"
+			(at 25.4 140.5 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left top)
+			)
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 139.7 109.22)
+		(size 91.44 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke (width 0.3) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "0d378168-1a5e-5b5b-84bd-90ec692f4422")
+		(property "Sheetname" "LTE modem and GNSS"
+			(at 139.7 108.42 0)
+			(effects
+				(font (size 2.2 2.2))
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "radio.kicad_sch"
+			(at 139.7 140.5 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left top)
+			)
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

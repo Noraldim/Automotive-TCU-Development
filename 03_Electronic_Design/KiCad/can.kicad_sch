@@ -1,0 +1,3043 @@
+(kicad_sch
+	(version 20250114)
+	(generator "tcu_gen_sch")
+	(generator_version "9.0")
+	(uuid "31379bde-0f15-5699-a8a5-8a6b94664246")
+	(paper "A4")
+	(title_block
+		(title "Automotive TCU - CAN interface")
+		(date "2026-12-29")
+		(rev "A1")
+		(company "Automotive TCU Development")
+		(comment 1 "Generated from tools/kicad/design.py")
+	)
+	(lib_symbols
+		(symbol "tcu:MCP2562-E-SN"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -10.16 8.89 0)
+				(effects
+					(font (size 1.27 1.27))
+					(justify left)
+				)
+			)
+			(property "Value" "MCP2562-E-SN"
+				(at 2.54 8.89 0)
+				(effects
+					(font (size 1.27 1.27))
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+				(at 0 -12.7 0)
+				(effects
+					(font (size 1.27 1.27) (italic yes))
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/25167A.pdf"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Description" "High-Speed CAN Transceiver, 1Mbps, 5V supply, Vio pin, -40C to +125C, SOIC-8"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "High-Speed CAN Transceiver"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm*"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(symbol "MCP2562-E-SN_0_1"
+				(rectangle
+					(start -10.16 7.62)
+					(end 10.16 -7.62)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "MCP2562-E-SN_1_1"
+				(pin input line
+					(at -12.7 5.08 0)
+					(length 2.54)
+					(name "TXD"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "1"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+				(pin output line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "RXD"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "4"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "Vio"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "5"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -5.08 0)
+					(length 2.54)
+					(name "STBY"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "8"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "3"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "2"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "CANH"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "7"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "CANL"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "6"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "tcu:+3V3"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(effects
+					(font (size 1.27 1.27))
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts (xy -0.762 1.27) (xy 0 2.54))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy 0 2.54) (xy 0.762 1.27))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy 0 0) (xy 0 2.54))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "1"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "tcu:+5V"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(effects
+					(font (size 1.27 1.27))
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts (xy -0.762 1.27) (xy 0 2.54))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy 0 2.54) (xy 0.762 1.27))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy 0 0) (xy 0 2.54))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "1"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "tcu:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font (size 1.27 1.27))
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts (xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "1"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "tcu:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font (size 1.27 1.27))
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font (size 1.27 1.27))
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke (width 0.254) (type default))
+					(fill (type none))
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "1"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "2"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "tcu:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font (size 1.27 1.27))
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(effects
+					(font (size 1.27 1.27))
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts (xy -2.032 0.762) (xy 2.032 0.762))
+					(stroke (width 0.508) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy -2.032 -0.762) (xy 2.032 -0.762))
+					(stroke (width 0.508) (type default))
+					(fill (type none))
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "1"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "2"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "tcu:L_Coupled_1423"
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "L"
+				(at 0 4.445 0)
+				(effects
+					(font (size 1.27 1.27))
+				)
+			)
+			(property "Value" "L_Coupled_1423"
+				(at 0 -4.445 0)
+				(effects
+					(font (size 1.27 1.27))
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Description" "Coupled inductor"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic coupled"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(symbol "L_Coupled_1423_0_1"
+				(circle
+					(center -3.048 1.524)
+					(radius 0.254)
+					(stroke (width 0) (type default))
+					(fill (type outline))
+				)
+				(circle
+					(center -3.048 -1.27)
+					(radius 0.254)
+					(stroke (width 0) (type default))
+					(fill (type outline))
+				)
+				(polyline
+					(pts (xy -2.54 2.032) (xy -2.54 2.54))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy -2.54 -2.032) (xy -2.54 -2.54))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(arc
+					(start -1.524 2.032)
+					(mid -2.032 1.5262)
+					(end -2.54 2.032)
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(arc
+					(start -2.54 -2.032)
+					(mid -2.032 -1.5262)
+					(end -1.524 -2.032)
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(arc
+					(start -0.508 2.032)
+					(mid -1.016 1.5262)
+					(end -1.524 2.032)
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(arc
+					(start -1.524 -2.032)
+					(mid -1.016 -1.5262)
+					(end -0.508 -2.032)
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(arc
+					(start 0.508 2.032)
+					(mid 0 1.5262)
+					(end -0.508 2.032)
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(arc
+					(start -0.508 -2.032)
+					(mid 0 -1.5262)
+					(end 0.508 -2.032)
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(arc
+					(start 1.524 2.032)
+					(mid 1.016 1.5262)
+					(end 0.508 2.032)
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(arc
+					(start 0.508 -2.032)
+					(mid 1.016 -1.5262)
+					(end 1.524 -2.032)
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(arc
+					(start 2.54 2.032)
+					(mid 2.032 1.5262)
+					(end 1.524 2.032)
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(arc
+					(start 1.524 -2.032)
+					(mid 2.032 -1.5262)
+					(end 2.54 -2.032)
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy 2.54 2.54) (xy 2.54 2.032))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy 2.54 -2.032) (xy 2.54 -2.54))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+			)
+			(symbol "L_Coupled_1423_1_1"
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "1"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "2"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "4"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "3"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "tcu:SolderJumper_2_Bridged"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(effects
+					(font (size 1.27 1.27))
+				)
+			)
+			(property "Value" "SolderJumper_2_Bridged"
+				(at 0 -2.54 0)
+				(effects
+					(font (size 1.27 1.27))
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged*"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_0_1"
+				(rectangle
+					(start -0.508 0.508)
+					(end 0.508 -0.508)
+					(stroke (width 0) (type default))
+					(fill (type outline))
+				)
+				(polyline
+					(pts (xy -0.254 1.016) (xy -0.254 -1.016))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke (width 0) (type default))
+					(fill (type outline))
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke (width 0) (type default))
+					(fill (type outline))
+				)
+				(polyline
+					(pts (xy 0.254 1.016) (xy 0.254 -1.016))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "1"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "2"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "tcu:NUP2105L"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 5.715 2.54 0)
+				(effects
+					(font (size 1.27 1.27))
+					(justify left)
+				)
+			)
+			(property "Value" "NUP2105L"
+				(at 5.715 0.635 0)
+				(effects
+					(font (size 1.27 1.27))
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.715 -1.27 0)
+				(effects
+					(font (size 1.27 1.27))
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
+				(at 3.175 3.175 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "Description" "Dual Line CAN Bus Protector, 24Vrwm"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "can esd protection suppression transient"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					(hide yes)
+				)
+			)
+			(symbol "NUP2105L_0_0"
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "3"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+			)
+			(symbol "NUP2105L_0_1"
+				(rectangle
+					(start -4.445 2.54)
+					(end 4.445 -2.54)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+				(polyline
+					(pts (xy -3.81 1.27) (xy -3.175 0.635) (xy -1.905 0.635) (xy -1.27 0))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy -2.54 2.54) (xy -2.54 0.635))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy -2.54 0.635) (xy -2.54 -1.27) (xy 2.54 -1.27) (xy 2.54 0.635))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy -2.54 0.635) (xy -1.905 -0.635) (xy -3.175 -0.635) (xy -2.54 0.635))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy -2.54 0.635) (xy -3.175 1.905) (xy -1.905 1.905) (xy -2.54 0.635) (xy -2.54 1.27))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy 0 -1.27) (xy 0 -2.54))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy 1.27 1.27) (xy 1.905 0.635) (xy 2.54 0.635) (xy 3.175 0.635) (xy 3.81 0))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy 2.54 2.54) (xy 2.54 0.635))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy 2.54 0.635) (xy 1.905 -0.635) (xy 3.175 -0.635) (xy 2.54 0.635))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy 2.54 0.635) (xy 3.175 1.905) (xy 1.905 1.905) (xy 2.54 0.635))
+					(stroke (width 0) (type default))
+					(fill (type none))
+				)
+			)
+			(symbol "NUP2105L_1_1"
+				(pin passive line
+					(at -2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "1"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+					(number "2"
+						(effects
+							(font (size 1.27 1.27))
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "tcu:MCP2562-E-SN")
+		(at 76.2 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1c6ba934-d075-5372-b692-c6ad2144c7c5")
+		(property "Reference" "U7"
+			(at 80.7 66.84 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Value" "MCP2562FD-E/SN"
+			(at 80.7 69.14 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Footprint" "tcu:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 76.2 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "MPN" "MCP2562FD-E/SN"
+			(at 76.2 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Microchip"
+			(at 76.2 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2a52654e-39b6-5089-a082-280b314c1e34")
+		)
+		(pin "4"
+			(uuid "ca1931cb-9f3a-5fd7-9e20-a20b1e7c62e2")
+		)
+		(pin "5"
+			(uuid "e61d7f60-88d3-5b9c-9b19-9c5a45fc2fc4")
+		)
+		(pin "8"
+			(uuid "f0d31db5-91c0-5b72-9648-a9532cf23ce8")
+		)
+		(pin "3"
+			(uuid "cc367eeb-e8a7-5aa7-9adf-bc7e0537c55b")
+		)
+		(pin "2"
+			(uuid "06eec9df-c63c-5484-bb2a-b732a97e4764")
+		)
+		(pin "7"
+			(uuid "d7520c48-77db-5ee1-8ec4-f7bdd6710c20")
+		)
+		(pin "6"
+			(uuid "1bc7653a-2bf0-5b18-9cd9-8df2c3fb8c27")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 63.5 71.12) (xy 60.96 71.12))
+		(stroke (width 0) (type default))
+		(uuid "c1b98c0e-ea42-5b75-9b00-f5205a95be44")
+	)
+	(global_label "CAN_TXD"
+		(shape bidirectional)
+		(at 60.96 71.12 180)
+		(effects
+			(font (size 1.27 1.27))
+			(justify right)
+		)
+		(uuid "614c0018-fa5c-5eb6-9824-c97c4667ba85")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 60.96 71.12 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts (xy 63.5 73.66) (xy 60.96 73.66))
+		(stroke (width 0) (type default))
+		(uuid "b90e25cd-506c-54a4-b574-0c25968e339c")
+	)
+	(global_label "CAN_RXD"
+		(shape bidirectional)
+		(at 60.96 73.66 180)
+		(effects
+			(font (size 1.27 1.27))
+			(justify right)
+		)
+		(uuid "fbf45ef9-bd17-5f72-be60-c687eac60885")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 60.96 73.66 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts (xy 63.5 78.74) (xy 60.96 78.74))
+		(stroke (width 0) (type default))
+		(uuid "d8d6bb40-f904-5912-b774-7c1b82a186fb")
+	)
+	(symbol
+		(lib_id "tcu:+3V3")
+		(at 60.96 78.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "40d82b53-c0d1-54b8-bdf7-b347487cdf0b")
+		(property "Reference" "#PWR401"
+			(at 60.96 78.74 90)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 55.46 78.74 90)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 78.74 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 78.74 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 78.74 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0ab51af1-02c1-57b6-b62b-d721bdfb39ee")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "#PWR401")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 63.5 81.28) (xy 60.96 81.28))
+		(stroke (width 0) (type default))
+		(uuid "4b27d757-a8e2-5513-a5d8-67977c7b3b9e")
+	)
+	(global_label "CAN_STBY"
+		(shape bidirectional)
+		(at 60.96 81.28 180)
+		(effects
+			(font (size 1.27 1.27))
+			(justify right)
+		)
+		(uuid "a93ed619-4f13-5a5e-82bc-42c7a098de1e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 60.96 81.28 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts (xy 76.2 66.04) (xy 76.2 63.5))
+		(stroke (width 0) (type default))
+		(uuid "94a0cf4f-f45d-5572-8c2e-90b4136de39c")
+	)
+	(symbol
+		(lib_id "tcu:+5V")
+		(at 76.2 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "be1d4315-6cc1-5270-8524-fd131502394e")
+		(property "Reference" "#PWR402"
+			(at 76.2 63.5 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 75 60.1 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 63.5 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 63.5 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 63.5 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "44f988f4-872a-559b-ad0e-5a3f1359dd6f")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "#PWR402")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 76.2 86.36) (xy 76.2 88.9))
+		(stroke (width 0) (type default))
+		(uuid "9f081966-32d4-5cf3-be6d-c71b9330c698")
+	)
+	(symbol
+		(lib_id "tcu:GND")
+		(at 76.2 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cfa6e91f-1362-5386-82ca-710099600057")
+		(property "Reference" "#PWR403"
+			(at 76.2 88.9 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 75 92.7 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 88.9 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 88.9 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 88.9 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7995565f-4c0c-543f-9157-08cb90e44aad")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "#PWR403")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "tcu:R")
+		(at 35.56 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1568c249-299c-53d0-8d58-45b1f6e70a71")
+		(property "Reference" "R21"
+			(at 38.16 74.9 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 38.16 77.5 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Footprint" "tcu:R_0603_1608Metric"
+			(at 35.56 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "MPN" "AC0603FR-0710KL"
+			(at 35.56 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 35.56 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "985e613d-53df-5a1a-b111-72cc1ebd0bee")
+		)
+		(pin "2"
+			(uuid "55c28e41-384d-57b8-a388-cb1089a783c3")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 35.56 72.39) (xy 35.56 69.85))
+		(stroke (width 0) (type default))
+		(uuid "f638a3f0-784a-5cd7-aec5-8d34f4b4bda2")
+	)
+	(symbol
+		(lib_id "tcu:+3V3")
+		(at 35.56 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5cddb964-f261-56f5-830e-e020cfc7d13c")
+		(property "Reference" "#PWR404"
+			(at 35.56 69.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 34.36 66.45 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 69.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 69.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 69.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3df7fb93-b833-5b5d-beb1-f843bbc15259")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "#PWR404")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 35.56 80.01) (xy 35.56 82.55))
+		(stroke (width 0) (type default))
+		(uuid "bc5333f4-2c0d-558a-b339-5929fd886268")
+	)
+	(global_label "CAN_STBY"
+		(shape bidirectional)
+		(at 35.56 82.55 270)
+		(effects
+			(font (size 1.27 1.27))
+			(justify right)
+		)
+		(uuid "2767bb2a-7168-546e-a41d-7cab75c14184")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.56 82.55 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "tcu:C")
+		(at 96.52 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6f7bb826-cb6d-5454-afdd-703e0fb03cf1")
+		(property "Reference" "C33"
+			(at 99.12 39.34 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 99.12 41.94 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Footprint" "tcu:C_0805_2012Metric"
+			(at 96.52 40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "MPN" "GCM21BR71A475KA73L"
+			(at 96.52 40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 96.52 40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8c18fc44-3e29-5ae9-8901-761bbc1da3d3")
+		)
+		(pin "2"
+			(uuid "b6f2ddab-c037-5bd9-b33b-9b4cee181d13")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 96.52 44.45) (xy 96.52 46.99))
+		(stroke (width 0) (type default))
+		(uuid "25ac07f6-c82d-516b-911b-a7216951652e")
+	)
+	(symbol
+		(lib_id "tcu:GND")
+		(at 96.52 46.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bb993d25-ca66-521b-9cbe-34389249b388")
+		(property "Reference" "#PWR405"
+			(at 96.52 46.99 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 95.32 50.79 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 46.99 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 46.99 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 46.99 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "03595778-7492-5775-96be-3074ece68b7f")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "#PWR405")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "tcu:C")
+		(at 114.3 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0cd085d5-0754-5b1f-8042-2c6d24ec4c84")
+		(property "Reference" "C34"
+			(at 116.9 39.34 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 116.9 41.94 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Footprint" "tcu:C_0603_1608Metric"
+			(at 114.3 40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "MPN" "GCM188R71H104KA57D"
+			(at 114.3 40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 114.3 40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2ce92b71-c759-5a24-8db1-5c95804c1485")
+		)
+		(pin "2"
+			(uuid "c74f41c7-7b16-5361-8d1e-1f5cace1d924")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 114.3 44.45) (xy 114.3 46.99))
+		(stroke (width 0) (type default))
+		(uuid "eb9f422d-3a09-5f8d-9d66-4164a9275504")
+	)
+	(symbol
+		(lib_id "tcu:GND")
+		(at 114.3 46.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c6e095c2-c0b8-5e9a-955c-86179cf6d621")
+		(property "Reference" "#PWR406"
+			(at 114.3 46.99 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 113.1 50.79 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 46.99 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 46.99 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 46.99 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b4b06a7e-8e6c-5f65-8426-ce68560647fb")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "#PWR406")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "tcu:C")
+		(at 132.08 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "09d1f055-a9e1-5c98-9923-d83ea7a30695")
+		(property "Reference" "C35"
+			(at 134.68 39.34 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 134.68 41.94 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Footprint" "tcu:C_0603_1608Metric"
+			(at 132.08 40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "MPN" "GCM188R71H104KA57D"
+			(at 132.08 40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 132.08 40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "da51cc1c-d69c-5558-bc34-35923d3e40ef")
+		)
+		(pin "2"
+			(uuid "14f83ee0-fd06-581f-8e75-4af99e3d54f8")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "C35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 132.08 36.83) (xy 132.08 34.29))
+		(stroke (width 0) (type default))
+		(uuid "7d15bcba-994c-5f9c-b713-3e597adbf7e7")
+	)
+	(symbol
+		(lib_id "tcu:+3V3")
+		(at 132.08 34.29 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7f8fbfb2-0bf4-5b29-b0c0-89c41bda9ef1")
+		(property "Reference" "#PWR407"
+			(at 132.08 34.29 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 130.88 30.89 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 34.29 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 34.29 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 34.29 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "de8e9c5c-4037-5545-b58b-03e2e46d10f8")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "#PWR407")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 132.08 44.45) (xy 132.08 46.99))
+		(stroke (width 0) (type default))
+		(uuid "9a00168b-9c8e-548f-a0af-5b4e2a3e21b3")
+	)
+	(symbol
+		(lib_id "tcu:GND")
+		(at 132.08 46.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "63a33371-8817-5b47-b62e-8955a20fd5c4")
+		(property "Reference" "#PWR408"
+			(at 132.08 46.99 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 130.88 50.79 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 46.99 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 46.99 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 46.99 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "43eed873-14d3-5d7d-a7f8-a8accf1c340c")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "#PWR408")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "tcu:L_Coupled_1423")
+		(at 111.76 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "12c67c71-b384-55be-8196-8075d4a4c28c")
+		(property "Reference" "L3"
+			(at 108.26 82.7 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Value" "1812CAN 51uH"
+			(at 108.26 85.1 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Footprint" "tcu:L_CommonModeChoke_Coilcraft_1812CAN"
+			(at 111.76 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 111.76 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "MPN" "1812CAN-513NRC"
+			(at 111.76 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 111.76 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b7513863-bea2-5251-856f-7f7d769c5291")
+		)
+		(pin "2"
+			(uuid "d1173a86-4ec2-545c-af21-875337a430aa")
+		)
+		(pin "4"
+			(uuid "a8ec7b08-db7e-5df6-85cc-851036e2a668")
+		)
+		(pin "3"
+			(uuid "703ddd3d-4d39-5980-8bf4-7b6bcae4d082")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "L3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "tcu:SolderJumper_2_Bridged")
+		(at 147.32 57.15 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "07603f29-7494-500f-81e0-9c7a10c85531")
+		(property "Reference" "JP1"
+			(at 149.92 55.85 90)
+			(effects
+				(font (size 1.27 1.27))
+				(justify right)
+			)
+		)
+		(property "Value" "TERM"
+			(at 149.92 58.45 90)
+			(effects
+				(font (size 1.27 1.27))
+				(justify right)
+			)
+		)
+		(property "Footprint" "tcu:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+			(at 147.32 57.15 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 57.15 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 57.15 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "90af162e-6728-5ac9-8e0d-d8b818a0ef24")
+		)
+		(pin "2"
+			(uuid "a0fe4a2c-b6b7-5d2e-946a-d8ec421d3f45")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "tcu:SolderJumper_2_Bridged")
+		(at 147.32 104.14 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "6b517737-a906-506f-b02a-3a72390d8629")
+		(property "Reference" "JP2"
+			(at 149.92 102.84 90)
+			(effects
+				(font (size 1.27 1.27))
+				(justify right)
+			)
+		)
+		(property "Value" "TERM"
+			(at 149.92 105.44 90)
+			(effects
+				(font (size 1.27 1.27))
+				(justify right)
+			)
+		)
+		(property "Footprint" "tcu:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+			(at 147.32 104.14 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 104.14 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 104.14 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6db5d7fb-230f-5d3f-89b5-b5646650bb59")
+		)
+		(pin "2"
+			(uuid "d59c5e60-ca7a-59cd-888c-aaf98ca62156")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "JP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "tcu:R")
+		(at 147.32 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e5a26636-f249-52b6-b092-b7aa39754446")
+		(property "Reference" "R22"
+			(at 149.92 68.55 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Value" "60.4"
+			(at 149.92 71.15 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Footprint" "tcu:R_1206_3216Metric"
+			(at 147.32 69.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 69.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 69.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW120660R4FKEA"
+			(at 147.32 69.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 147.32 69.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b861edd6-957e-5d64-8ce8-bb4f1a93f019")
+		)
+		(pin "2"
+			(uuid "751ded86-0c3f-5ce5-b0c2-a73c9353784e")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "tcu:R")
+		(at 147.32 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9a226cb2-f15a-5eea-b3fa-fe862a5b1706")
+		(property "Reference" "R23"
+			(at 149.92 88.87 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Value" "60.4"
+			(at 149.92 91.47 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Footprint" "tcu:R_1206_3216Metric"
+			(at 147.32 90.17 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 90.17 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 90.17 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW120660R4FKEA"
+			(at 147.32 90.17 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 147.32 90.17 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "012c585a-e215-5f13-9577-0f7b892a890d")
+		)
+		(pin "2"
+			(uuid "f5791368-559a-50ec-8681-28818c6db83d")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "tcu:C")
+		(at 167.64 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "30b5b998-9b2d-5d37-b1ba-5b55ebbe6c36")
+		(property "Reference" "C36"
+			(at 170.24 88.87 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Value" "4.7nF/100V"
+			(at 170.24 91.47 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Footprint" "tcu:C_0603_1608Metric"
+			(at 167.64 90.17 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 90.17 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 167.64 90.17 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "MPN" "GCM188R72A472KA37D"
+			(at 167.64 90.17 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 167.64 90.17 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "abb5a75b-d652-5534-b255-54f9aa4b142f")
+		)
+		(pin "2"
+			(uuid "d02b2148-280c-54f5-8bdc-688f9794b872")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 167.64 93.98) (xy 167.64 96.52))
+		(stroke (width 0) (type default))
+		(uuid "9bf3874d-dbeb-5356-830d-0279e25a291f")
+	)
+	(symbol
+		(lib_id "tcu:GND")
+		(at 167.64 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cf2e2fb5-41b3-5c71-a702-32d76ac3a33c")
+		(property "Reference" "#PWR409"
+			(at 167.64 96.52 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 166.44 100.32 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" ""
+			(at 167.64 96.52 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 96.52 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 167.64 96.52 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bead161f-4221-5c91-bcfe-793bcc56f31b")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "#PWR409")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "tcu:NUP2105L")
+		(at 203.2 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3566cc7d-d208-536f-bf0f-723002433136")
+		(property "Reference" "D5"
+			(at 207.4 98.72 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Value" "NUP2105L"
+			(at 207.4 101.12 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Footprint" "tcu:SOT-23"
+			(at 203.2 96.52 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 96.52 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 203.2 96.52 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "MPN" "SZNUP2105LT1G"
+			(at 203.2 96.52 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 203.2 96.52 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "d8628ebc-8a01-544e-a66c-eb3b51fccc0f")
+		)
+		(pin "1"
+			(uuid "b87f900d-b4c2-59de-91db-53b7e57b2f40")
+		)
+		(pin "2"
+			(uuid "fd9b1057-1c20-53fb-8f9a-fb405dd2c60d")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 203.2 101.6) (xy 203.2 104.14))
+		(stroke (width 0) (type default))
+		(uuid "18049472-779a-5e66-9c6f-df9936a67ca9")
+	)
+	(symbol
+		(lib_id "tcu:GND")
+		(at 203.2 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "32946f39-5c7a-556b-80af-73e06ff1e0ae")
+		(property "Reference" "#PWR410"
+			(at 203.2 104.14 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 202 107.94 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 104.14 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 104.14 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 203.2 104.14 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cba04b15-43ae-5d1e-90b5-8845657d8d8f")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "#PWR410")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 205.74 91.44) (xy 205.74 88.9))
+		(stroke (width 0) (type default))
+		(uuid "54766685-873d-53eb-a2ee-3c497a44dc34")
+	)
+	(global_label "CANL_EXT"
+		(shape bidirectional)
+		(at 205.74 88.9 90)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "a6b7c019-12f9-5b4c-9f1a-a700146346de")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 205.74 88.9 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts (xy 88.9 73.66) (xy 106.68 73.66))
+		(stroke (width 0) (type default))
+		(uuid "3b74ccd3-9a32-5c31-87ce-a8047d460aea")
+	)
+	(label "CANH"
+		(at 90.17 73.66 0)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left bottom)
+		)
+		(uuid "4e0004f0-dc7f-5a6b-b28b-183c6ffe4171")
+	)
+	(wire
+		(pts (xy 88.9 78.74) (xy 106.68 78.74))
+		(stroke (width 0) (type default))
+		(uuid "210028c9-c350-5bf5-b8f6-678bf0132596")
+	)
+	(label "CANL"
+		(at 90.17 78.74 0)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left bottom)
+		)
+		(uuid "f5e320dd-69c9-51ef-924c-eb092c8c6561")
+	)
+	(wire
+		(pts (xy 116.84 73.66) (xy 119.38 73.66))
+		(stroke (width 0) (type default))
+		(uuid "69d545b6-fa08-5aa9-a310-a579f55867e8")
+	)
+	(wire
+		(pts (xy 119.38 73.66) (xy 119.38 50.8))
+		(stroke (width 0) (type default))
+		(uuid "04c69a1d-1532-5d62-8cac-c498742ca6fa")
+	)
+	(wire
+		(pts (xy 147.32 53.34) (xy 147.32 50.8))
+		(stroke (width 0) (type default))
+		(uuid "53a21766-089b-579d-be7a-b9390aed3ebf")
+	)
+	(wire
+		(pts (xy 200.66 91.44) (xy 200.66 50.8))
+		(stroke (width 0) (type default))
+		(uuid "2aa1c683-7224-52f7-b71e-6ab83a173716")
+	)
+	(wire
+		(pts (xy 119.38 50.8) (xy 147.32 50.8))
+		(stroke (width 0) (type default))
+		(uuid "3c2b93a3-25ad-53b0-a77e-49a38dafbc6b")
+	)
+	(wire
+		(pts (xy 147.32 50.8) (xy 200.66 50.8))
+		(stroke (width 0) (type default))
+		(uuid "e5552dbe-e333-5ce7-a27c-efe338d7f36f")
+	)
+	(wire
+		(pts (xy 200.66 50.8) (xy 203.2 50.8))
+		(stroke (width 0) (type default))
+		(uuid "3039b7e4-5cb5-52b9-a6b7-f1dc86887901")
+	)
+	(junction
+		(at 147.32 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a4a24e0c-1b30-5806-9796-9baf41f7945f")
+	)
+	(junction
+		(at 200.66 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "53b8aeae-7ca8-55dc-9448-69361ca211f6")
+	)
+	(global_label "CANH_EXT"
+		(shape bidirectional)
+		(at 203.2 50.8 0)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "3f4a2512-7937-5a4c-b441-c38a5642359f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 203.2 50.8 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts (xy 116.84 78.74) (xy 119.38 78.74))
+		(stroke (width 0) (type default))
+		(uuid "59087bb2-f8da-58d0-be78-3d9bf2441051")
+	)
+	(wire
+		(pts (xy 119.38 78.74) (xy 119.38 116.84))
+		(stroke (width 0) (type default))
+		(uuid "6d7f30b9-d2ac-5d8c-babf-6f9924b51797")
+	)
+	(wire
+		(pts (xy 147.32 107.95) (xy 147.32 116.84))
+		(stroke (width 0) (type default))
+		(uuid "5eb4a128-173c-5975-86a2-e8fb9e84c2bb")
+	)
+	(wire
+		(pts (xy 119.38 116.84) (xy 147.32 116.84))
+		(stroke (width 0) (type default))
+		(uuid "083fa4fb-2166-5caf-b623-4628a6cd001a")
+	)
+	(wire
+		(pts (xy 147.32 116.84) (xy 149.86 116.84))
+		(stroke (width 0) (type default))
+		(uuid "1f49d9c2-5dd9-5337-aced-f86a4ee0286b")
+	)
+	(junction
+		(at 147.32 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec93881d-0cb3-58f0-8460-6abc80546af2")
+	)
+	(global_label "CANL_EXT"
+		(shape bidirectional)
+		(at 149.86 116.84 0)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "aa312ecc-5cc0-5d7f-b12f-fb2323cd9237")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 149.86 116.84 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts (xy 147.32 60.96) (xy 147.32 66.04))
+		(stroke (width 0) (type default))
+		(uuid "55b09051-d983-5f88-9f8e-a774ad7a23ad")
+	)
+	(label "TERM_H"
+		(at 147.32 66.04 90)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left bottom)
+		)
+		(uuid "c3a62173-cc7f-5b97-b066-03ef3d73988f")
+	)
+	(wire
+		(pts (xy 147.32 73.66) (xy 147.32 81.28))
+		(stroke (width 0) (type default))
+		(uuid "d73fcaf4-e4fa-5e40-86bc-0b91576f2efc")
+	)
+	(wire
+		(pts (xy 147.32 86.36) (xy 147.32 81.28))
+		(stroke (width 0) (type default))
+		(uuid "a5a77a14-a17b-5a54-9ac1-b263e18a3e89")
+	)
+	(wire
+		(pts (xy 167.64 86.36) (xy 167.64 81.28))
+		(stroke (width 0) (type default))
+		(uuid "4461375b-aefc-5a25-bd5e-aeb2fa1682e3")
+	)
+	(wire
+		(pts (xy 147.32 81.28) (xy 167.64 81.28))
+		(stroke (width 0) (type default))
+		(uuid "5cd799c9-5349-5d05-82fd-1ed5cad395c9")
+	)
+	(junction
+		(at 147.32 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b7b3c9d9-c6f2-59b0-b0a3-e247f7b7627d")
+	)
+	(label "TERM_M"
+		(at 148.59 81.28 0)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left bottom)
+		)
+		(uuid "47bf4abc-a144-523a-af0d-cbb5ffd12b65")
+	)
+	(wire
+		(pts (xy 147.32 93.98) (xy 147.32 100.33))
+		(stroke (width 0) (type default))
+		(uuid "f38de312-76e8-53ea-a334-00cfb565c54b")
+	)
+	(label "TERM_L"
+		(at 147.32 100.33 90)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left bottom)
+		)
+		(uuid "92130f01-1ebc-5246-b98c-27de27ba8ca7")
+	)
+	(wire
+		(pts (xy 96.52 36.83) (xy 96.52 33.02))
+		(stroke (width 0) (type default))
+		(uuid "49083585-7d14-5a7e-969c-b39a188d2f8f")
+	)
+	(wire
+		(pts (xy 114.3 36.83) (xy 114.3 33.02))
+		(stroke (width 0) (type default))
+		(uuid "accbb62f-ec99-5232-8376-3f9bdb4675f6")
+	)
+	(wire
+		(pts (xy 93.98 33.02) (xy 96.52 33.02))
+		(stroke (width 0) (type default))
+		(uuid "c2c5f15e-fb5a-580e-82bc-37422e09fe79")
+	)
+	(wire
+		(pts (xy 96.52 33.02) (xy 114.3 33.02))
+		(stroke (width 0) (type default))
+		(uuid "f417a6be-c313-5629-ba38-832f99448b91")
+	)
+	(junction
+		(at 96.52 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "570c3de5-6fa6-55b0-a7e0-38567340fad5")
+	)
+	(symbol
+		(lib_id "tcu:+5V")
+		(at 93.98 33.02 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "01c17d27-2ac0-59a5-9623-822d11935231")
+		(property "Reference" "#PWR411"
+			(at 93.98 33.02 90)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 88.48 33.02 90)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 33.02 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 33.02 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 93.98 33.02 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2cbd48d1-880c-5992-bb20-bb789d17650b")
+		)
+		(instances
+			(project "tcu"
+				(path "/78cb06c3-edf3-511a-aff4-4a417bc2531d/896e9e79-0434-57c7-a20d-d9da25620c01"
+					(reference "#PWR411")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "CAN FD transceiver, common-mode choke, split termination, ESD protection"
+		(exclude_from_sim no)
+		(at 25.4 20.32 0)
+		(effects
+			(font (size 2.5 2.5) (bold yes))
+			(justify left bottom)
+		)
+		(uuid "62f8c16d-6f2f-59ad-8021-ff1fc0f79318")
+	)
+	(text "The TCU is normally a stub node. Cut JP1 and JP2 when both bus ends are already terminated."
+		(exclude_from_sim no)
+		(at 25.4 152.4 0)
+		(effects
+			(font (size 1.6 1.6))
+			(justify left bottom)
+		)
+		(uuid "9dd30794-638d-595b-92b8-40340555d5d6")
+	)
+)

@@ -1,0 +1,13 @@
+# cloud platform and demo
+fastapi>=0.110
+uvicorn>=0.29
+paho-mqtt>=2.0
+amqtt>=0.11
+# tests
+pytest>=8
+httpx>=0.27
+# document generation (tools/docs)
+openpyxl>=3.1
+reportlab>=4.0
+pypdf>=4.0
+matplotlib>=3.8

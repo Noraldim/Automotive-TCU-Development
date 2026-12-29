@@ -1,0 +1,13 @@
+# mosquitto ACL: the user name of a vehicle is its VIN
+pattern write tcu/%u/telemetry
+pattern write tcu/%u/status
+pattern write tcu/%u/dtc
+pattern write tcu/%u/resp
+pattern read tcu/%u/cmd
+
+user backend
+topic read tcu/+/telemetry
+topic read tcu/+/status
+topic read tcu/+/dtc
+topic read tcu/+/resp
+topic write tcu/+/cmd

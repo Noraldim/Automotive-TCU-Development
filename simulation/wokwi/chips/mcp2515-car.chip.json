@@ -1,0 +1,12 @@
+{
+  "name": "MCP2515 + vehicle",
+  "author": "Automotive TCU project",
+  "pins": ["VCC", "GND", "CS", "SO", "SI", "SCK", "INT", "CANH", "CANL"],
+  "controls": [
+    { "id": "speed", "label": "Speed (km/h)", "type": "range", "min": 0, "max": 250, "step": 1 },
+    { "id": "rpm", "label": "Engine speed (rpm)", "type": "range", "min": 0, "max": 7000, "step": 50 },
+    { "id": "coolant", "label": "Coolant (degC)", "type": "range", "min": -40, "max": 130, "step": 1 },
+    { "id": "ignition", "label": "Ignition 0 off, 1 acc, 2 on, 3 crank", "type": "range", "min": 0, "max": 3, "step": 1 },
+    { "id": "fault", "label": "Fault 0 none, 1 no ECM, 2 no ABS, 3 bad CRC, 4 bus-off", "type": "range", "min": 0, "max": 4, "step": 1 }
+  ]
+}

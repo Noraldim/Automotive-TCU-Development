@@ -1,0 +1,1206 @@
+{
+ "method": "Software-in-the-loop (host build of the firmware, virtual time)",
+ "date": "2026-12-29T18:07:46",
+ "environment": "Linux x86_64, gcc 14.2.0, Python 3.13.5",
+ "tests": [
+  {
+   "dvp": "CAN-01",
+   "test": "test_can.py::test_signal_decoding",
+   "title": "Every vehicle signal reaches the cloud with the value that was sent on CAN.",
+   "result": "passed",
+   "duration": 0.131,
+   "measurements": [
+    {
+     "name": "speed error",
+     "value": 0.0,
+     "unit": "km/h",
+     "lo": null,
+     "hi": 0.01,
+     "ok": true
+    },
+    {
+     "name": "engine speed error",
+     "value": 0,
+     "unit": "rpm",
+     "lo": null,
+     "hi": 1,
+     "ok": true
+    },
+    {
+     "name": "odometer error",
+     "value": 0.223,
+     "unit": "km",
+     "lo": null,
+     "hi": 0.3,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "CAN-02",
+   "test": "test_can.py::test_message_timeout[192-U0100-87-1.5]",
+   "title": "A missing message sets its own DTC in time, its signals disappear, and the DTC heals.",
+   "result": "passed",
+   "duration": 0.153,
+   "measurements": [
+    {
+     "name": "U0100-87 reported in cloud after",
+     "value": 1.154,
+     "unit": "s",
+     "lo": null,
+     "hi": 1.5,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "CAN-02",
+   "test": "test_can.py::test_message_timeout[208-U0121-87-1.5]",
+   "title": "A missing message sets its own DTC in time, its signals disappear, and the DTC heals.",
+   "result": "passed",
+   "duration": 0.154,
+   "measurements": [
+    {
+     "name": "U0121-87 reported in cloud after",
+     "value": 1.154,
+     "unit": "s",
+     "lo": null,
+     "hi": 1.5,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "CAN-02",
+   "test": "test_can.py::test_message_timeout[416-U0140-87-2.0]",
+   "title": "A missing message sets its own DTC in time, its signals disappear, and the DTC heals.",
+   "result": "passed",
+   "duration": 0.16,
+   "measurements": [
+    {
+     "name": "U0140-87 reported in cloud after",
+     "value": 1.654,
+     "unit": "s",
+     "lo": null,
+     "hi": 2.0,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "CAN-02",
+   "test": "test_can.py::test_message_timeout[752-U0155-87-2.0]",
+   "title": "A missing message sets its own DTC in time, its signals disappear, and the DTC heals.",
+   "result": "passed",
+   "duration": 0.164,
+   "measurements": [
+    {
+     "name": "U0155-87 reported in cloud after",
+     "value": 1.654,
+     "unit": "s",
+     "lo": null,
+     "hi": 2.0,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "CAN-03",
+   "test": "test_can.py::test_e2e_protection[corrupt]",
+   "title": "Frames with a wrong CRC or a stuck counter are not used and set U0401.",
+   "result": "passed",
+   "duration": 0.139,
+   "measurements": [
+    {
+     "name": "U0401 reported after",
+     "value": 0.454,
+     "unit": "s",
+     "lo": null,
+     "hi": 1.5,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "CAN-03",
+   "test": "test_can.py::test_e2e_protection[freeze]",
+   "title": "Frames with a wrong CRC or a stuck counter are not used and set U0401.",
+   "result": "passed",
+   "duration": 0.141,
+   "measurements": [
+    {
+     "name": "U0401 reported after",
+     "value": 0.554,
+     "unit": "s",
+     "lo": null,
+     "hi": 1.5,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "CAN-04",
+   "test": "test_can.py::test_bus_off_recovery",
+   "title": "Bus-off is detected, recovery is attempted with back-off, and communication returns.",
+   "result": "passed",
+   "duration": 0.202,
+   "measurements": [
+    {
+     "name": "U0073 reported after",
+     "value": 0.354,
+     "unit": "s",
+     "lo": null,
+     "hi": 1.0,
+     "ok": true
+    },
+    {
+     "name": "restart attempts in 20 s bus-off",
+     "value": 24,
+     "unit": "",
+     "lo": 15,
+     "hi": 30,
+     "ok": true
+    },
+    {
+     "name": "first frame sent after",
+     "value": 0.148,
+     "unit": "s",
+     "lo": null,
+     "hi": 2.0,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "CAN-05",
+   "test": "test_can.py::test_status_frame",
+   "title": "TCU_STATUS: 500 ms cycle, correct CRC and running counter.",
+   "result": "passed",
+   "duration": 0.152,
+   "measurements": [
+    {
+     "name": "shortest period",
+     "value": 500,
+     "unit": "ms",
+     "lo": 450,
+     "hi": null,
+     "ok": true
+    },
+    {
+     "name": "longest period",
+     "value": 500,
+     "unit": "ms",
+     "lo": null,
+     "hi": 550,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "CAN-06",
+   "test": "test_can.py::test_bus_overload",
+   "title": "100 % load with foreign identifiers does not disturb reception.",
+   "result": "passed",
+   "duration": 0.15,
+   "measurements": [
+    {
+     "name": "active DTCs under overload",
+     "value": 0,
+     "unit": "",
+     "lo": null,
+     "hi": 0,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "DIA-01",
+   "test": "test_diagnostics.py::test_read_identifiers",
+   "title": "Identification and live data by service 0x22, including a multi-frame response.",
+   "result": "passed",
+   "duration": 0.082,
+   "measurements": [
+    {
+     "name": "response time multi-frame",
+     "value": 3,
+     "unit": "ms",
+     "lo": null,
+     "hi": 50,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "DIA-01",
+   "test": "test_diagnostics.py::test_negative_responses",
+   "title": "Wrong service, length, range and session give the NRCs of ISO 14229.",
+   "result": "passed",
+   "duration": 0.008,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "DIA-02",
+   "test": "test_diagnostics.py::test_dtc_lifecycle_and_freeze_frame",
+   "title": "Status bits, snapshot data, healing and clearing of a DTC.",
+   "result": "passed",
+   "duration": 0.13,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "DIA-03",
+   "test": "test_diagnostics.py::test_dtc_survives_power_loss",
+   "title": "Stored DTCs are still there after a power cut; a damaged slot falls back to the other one.",
+   "result": "passed",
+   "duration": 0.226,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "DIA-04",
+   "test": "test_diagnostics.py::test_security_access_and_vin",
+   "title": "The VIN can only be written after a correct seed/key exchange; three errors lock out.",
+   "result": "passed",
+   "duration": 0.061,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "DIA-05",
+   "test": "test_diagnostics.py::test_remote_diagnostics",
+   "title": "DTCs are read and cleared from the cloud; write and reset services are refused.",
+   "result": "passed",
+   "duration": 0.11,
+   "measurements": [
+    {
+     "name": "remote request to response",
+     "value": 0.078,
+     "unit": "s",
+     "lo": null,
+     "hi": 2,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "DIA-06",
+   "test": "test_diagnostics.py::test_malformed_input",
+   "title": "Random diagnostic frames and cloud commands do not crash or block the TCU.",
+   "result": "passed",
+   "duration": 0.138,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "PWR-01",
+   "test": "test_diagnostics.py::test_supply_supervision[8500-P0562-16-3.0]",
+   "title": "Under- and overvoltage are reported; hysteresis prevents toggling.",
+   "result": "passed",
+   "duration": 0.138,
+   "measurements": [
+    {
+     "name": "P0562-16 after",
+     "value": 2.154,
+     "unit": "s",
+     "lo": null,
+     "hi": 3.0,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "PWR-01",
+   "test": "test_diagnostics.py::test_supply_supervision[17000-P0563-17-1.5]",
+   "title": "Under- and overvoltage are reported; hysteresis prevents toggling.",
+   "result": "passed",
+   "duration": 0.127,
+   "measurements": [
+    {
+     "name": "P0563-17 after",
+     "value": 0.654,
+     "unit": "s",
+     "lo": null,
+     "hi": 1.5,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "PWR-01",
+   "test": "test_diagnostics.py::test_cranking_is_not_a_fault",
+   "title": "A 6.5 V dip while the starter runs does not set P0562.",
+   "result": "passed",
+   "duration": 0.12,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "PWR-02",
+   "test": "test_diagnostics.py::test_sleep_and_wake",
+   "title": "Ignition off: farewell message, modem off, silent on CAN. Ignition on: back online.",
+   "result": "passed",
+   "duration": 1.025,
+   "measurements": [
+    {
+     "name": "sleep entered after ignition off",
+     "value": 120.371,
+     "unit": "s",
+     "lo": 119,
+     "hi": 135,
+     "ok": true
+    },
+    {
+     "name": "awake after",
+     "value": 0.1,
+     "unit": "s",
+     "lo": null,
+     "hi": 0.5,
+     "ok": true
+    },
+    {
+     "name": "online after wake-up",
+     "value": 10.529,
+     "unit": "s",
+     "lo": null,
+     "hi": 30,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "PWR-02",
+   "test": "test_diagnostics.py::test_no_sleep_with_running_engine",
+   "title": "A lost BODY_1 while the engine runs must not send the TCU to sleep.",
+   "result": "passed",
+   "duration": 0.969,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SYS-01",
+   "test": "test_diagnostics.py::test_watchdog_reset_reported",
+   "title": "A watchdog reset leaves a trace (B1A23) and the TCU returns to service.",
+   "result": "passed",
+   "duration": 0.129,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SYS-01",
+   "test": "test_diagnostics.py::test_overtemperature",
+   "title": "Board temperature above 105 degC sets B1A22.",
+   "result": "passed",
+   "duration": 0.08,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SYS-02",
+   "test": "test_diagnostics.py::test_millis_wraparound",
+   "title": "The 32-bit millisecond counter overflows after 49.7 days without any effect.",
+   "result": "passed",
+   "duration": 0.293,
+   "measurements": [
+    {
+     "name": "telemetry messages across overflow",
+     "value": 8,
+     "unit": "",
+     "lo": 7,
+     "hi": null,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "GNS-01",
+   "test": "test_gnss.py::test_position",
+   "title": "The reported position equals the receiver position (software error only).",
+   "result": "passed",
+   "duration": 0.12,
+   "measurements": [
+    {
+     "name": "conversion error",
+     "value": 0.0,
+     "unit": "m",
+     "lo": null,
+     "hi": 0.05,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "GNS-01",
+   "test": "test_gnss.py::test_hemispheres[-33.8688-151.2093]",
+   "title": "Signs are correct in all hemispheres and near the equator, meridian and date line.",
+   "result": "passed",
+   "duration": 0.094,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "GNS-01",
+   "test": "test_gnss.py::test_hemispheres[40.7128--74.006]",
+   "title": "Signs are correct in all hemispheres and near the equator, meridian and date line.",
+   "result": "passed",
+   "duration": 0.095,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "GNS-01",
+   "test": "test_gnss.py::test_hemispheres[-0.0001--0.0001]",
+   "title": "Signs are correct in all hemispheres and near the equator, meridian and date line.",
+   "result": "passed",
+   "duration": 0.095,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "GNS-01",
+   "test": "test_gnss.py::test_hemispheres[0.5-179.9999]",
+   "title": "Signs are correct in all hemispheres and near the equator, meridian and date line.",
+   "result": "passed",
+   "duration": 0.095,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "GNS-02",
+   "test": "test_gnss.py::test_no_fix_means_no_position",
+   "title": "In a tunnel the position is left out, never frozen; after 2 min without fix B1A02 is set.",
+   "result": "passed",
+   "duration": 1.427,
+   "measurements": [
+    {
+     "name": "B1A02 reported after loss of fix",
+     "value": 121.654,
+     "unit": "s",
+     "lo": 115,
+     "hi": 130,
+     "ok": true
+    },
+    {
+     "name": "position back after",
+     "value": 5.879,
+     "unit": "s",
+     "lo": null,
+     "hi": 8,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "GNS-03",
+   "test": "test_gnss.py::test_receiver_silent",
+   "title": "A dead receiver or a broken UART line sets B1A01.",
+   "result": "passed",
+   "duration": 0.107,
+   "measurements": [
+    {
+     "name": "B1A01 reported after",
+     "value": 4.654,
+     "unit": "s",
+     "lo": null,
+     "hi": 6.5,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "GNS-02",
+   "test": "test_gnss.py::test_poor_hdop_rejected",
+   "title": "A fix with HDOP above 10 is not used.",
+   "result": "passed",
+   "duration": 0.105,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "LTE-01",
+   "test": "test_lte.py::test_time_to_online",
+   "title": "Power-on to MQTT session (modem boot 9 s, network and broker available).",
+   "result": "passed",
+   "duration": 0.07,
+   "measurements": [
+    {
+     "name": "time to online",
+     "value": 12.529,
+     "unit": "s",
+     "lo": null,
+     "hi": 30,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "LTE-02",
+   "test": "test_lte.py::test_last_will",
+   "title": "The broker holds a last will, so the cloud notices a sudden power loss.",
+   "result": "passed",
+   "duration": 0.064,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "LTE-03",
+   "test": "test_lte.py::test_network_loss_and_buffering",
+   "title": "Ten minutes without network: no sample is lost, all are uploaded afterwards.",
+   "result": "passed",
+   "duration": 3.183,
+   "measurements": [
+    {
+     "name": "stored samples",
+     "value": 118,
+     "unit": "",
+     "lo": 115,
+     "hi": null,
+     "ok": true
+    },
+    {
+     "name": "online again after",
+     "value": 6.083,
+     "unit": "s",
+     "lo": null,
+     "hi": 90,
+     "ok": true
+    },
+    {
+     "name": "backlog uploaded after",
+     "value": 15.125,
+     "unit": "s",
+     "lo": null,
+     "hi": 60,
+     "ok": true
+    },
+    {
+     "name": "missing samples",
+     "value": 0,
+     "unit": "",
+     "lo": null,
+     "hi": 0,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "LTE-04",
+   "test": "test_lte.py::test_buffer_overflow_keeps_newest",
+   "title": "After 15 minutes offline the newest 120 samples are kept and losses are counted.",
+   "result": "passed",
+   "duration": 4.694,
+   "measurements": [
+    {
+     "name": "lost samples reported",
+     "value": 67,
+     "unit": "",
+     "lo": 50,
+     "hi": 80,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "LTE-05",
+   "test": "test_lte.py::test_dead_modem",
+   "title": "A hung modem is power-cycled until it answers again. The CAN side is not affected.",
+   "result": "passed",
+   "duration": 0.502,
+   "measurements": [
+    {
+     "name": "rail switched off after",
+     "value": 10.004,
+     "unit": "s",
+     "lo": null,
+     "hi": 30,
+     "ok": true
+    },
+    {
+     "name": "power cycles while dead",
+     "value": 3,
+     "unit": "",
+     "lo": 2,
+     "hi": null,
+     "ok": true
+    },
+    {
+     "name": "recovered after",
+     "value": 0.88,
+     "unit": "s",
+     "lo": null,
+     "hi": 60,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "LTE-06",
+   "test": "test_lte.py::test_sim_missing",
+   "title": "No SIM: B1A11 readable on CAN; the TCU recovers when the SIM is back.",
+   "result": "passed",
+   "duration": 0.097,
+   "measurements": [
+    {
+     "name": "online after SIM insertion",
+     "value": 0.643,
+     "unit": "s",
+     "lo": null,
+     "hi": 90,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "LTE-07",
+   "test": "test_lte.py::test_registration_denied",
+   "title": "Registration denied for 90 s sets U1A12; roaming (stat 5) is accepted.",
+   "result": "passed",
+   "duration": 0.551,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "LTE-08",
+   "test": "test_lte.py::test_backoff_grows",
+   "title": "With a refusing broker the retry distance grows, so the network is not flooded.",
+   "result": "passed",
+   "duration": 1.962,
+   "measurements": [
+    {
+     "name": "connection attempts in 400 s",
+     "value": 12,
+     "unit": "",
+     "lo": 4,
+     "hi": 20,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "LTE-09",
+   "test": "test_lte.py::test_telemetry_interval",
+   "title": "Sampling period while driving is 5 s, measured with the GNSS time stamps.",
+   "result": "passed",
+   "duration": 0.694,
+   "measurements": [
+    {
+     "name": "shortest interval",
+     "value": 5,
+     "unit": "s",
+     "lo": 4,
+     "hi": null,
+     "ok": true
+    },
+    {
+     "name": "longest interval",
+     "value": 5,
+     "unit": "s",
+     "lo": null,
+     "hi": 6,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "LTE-05",
+   "test": "test_lte.py::test_garbage_on_modem_uart",
+   "title": "Random bytes on the UART do not stop the link manager.",
+   "result": "passed",
+   "duration": 0.353,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "OTA-01",
+   "test": "test_ota.py::test_update_end_to_end",
+   "title": "Download while driving, install only when parked, confirm after the first connection.",
+   "result": "passed",
+   "duration": 0.325,
+   "measurements": [
+    {
+     "name": "60 kB downloaded and verified in",
+     "value": 5.329,
+     "unit": "s",
+     "lo": null,
+     "hi": 120,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "OTA-02",
+   "test": "test_ota.py::test_manifest_checks",
+   "title": "Wrong signature, old version, oversize and altered fields are refused before any download.",
+   "result": "passed",
+   "duration": 0.072,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "OTA-03",
+   "test": "test_ota.py::test_corrupted_download",
+   "title": "An image damaged on the way is detected by its hash and never installed.",
+   "result": "passed",
+   "duration": 0.126,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "OTA-03",
+   "test": "test_ota.py::test_download_resumes",
+   "title": "Read errors and a network loss in the middle of the download are survived.",
+   "result": "passed",
+   "duration": 0.213,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "OTA-04",
+   "test": "test_ota.py::test_power_loss_at_any_point",
+   "title": "Power is cut at points across the whole installation. The next start always completes it.",
+   "result": "passed",
+   "duration": 1.481,
+   "measurements": [
+    {
+     "name": "flash operations of one installation",
+     "value": 496,
+     "unit": "",
+     "lo": null,
+     "hi": null,
+     "ok": true
+    },
+    {
+     "name": "cut points tested",
+     "value": 148,
+     "unit": "",
+     "lo": 100,
+     "hi": null,
+     "ok": true
+    },
+    {
+     "name": "unbootable results",
+     "value": 0,
+     "unit": "",
+     "lo": null,
+     "hi": 0,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "OTA-05",
+   "test": "test_ota.py::test_rollback",
+   "title": "An image that never gets online is replaced by the previous one after three trials.",
+   "result": "passed",
+   "duration": 0.166,
+   "measurements": [
+    {
+     "name": "starts until rollback",
+     "value": 4,
+     "unit": "",
+     "lo": null,
+     "hi": 4,
+     "ok": true
+    }
+   ],
+   "error": null
+  },
+  {
+   "dvp": "OTA-05",
+   "test": "test_ota.py::test_trial_timeout_resets",
+   "title": "A trial image without cloud contact for 10 minutes requests a reset by itself.",
+   "result": "passed",
+   "duration": 3.243,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SW-01",
+   "test": "test_units.py::test_crc_vectors",
+   "title": "CRC-8 SAE J1850 and CRC-32 check values for '123456789'.",
+   "result": "passed",
+   "duration": 0.0,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SW-01",
+   "test": "test_units.py::test_sha256_and_hmac_match_hashlib",
+   "title": "SHA-256 and HMAC equal hashlib for all lengths around the block borders.",
+   "result": "passed",
+   "duration": 0.002,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SW-02",
+   "test": "test_units.py::test_nmea_reference_sentences",
+   "title": "Known sentences give the right position, time, speed, in all four hemispheres.",
+   "result": "passed",
+   "duration": 0.0,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SW-02",
+   "test": "test_units.py::test_nmea_epoch_against_libc",
+   "title": "Date conversion equals the C library for random dates from 2000 to 2099.",
+   "result": "passed",
+   "duration": 0.006,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SW-02",
+   "test": "test_units.py::test_nmea_rejects_damage",
+   "title": "Bad checksum, over-long line, bad coordinates and random bytes are rejected.",
+   "result": "passed",
+   "duration": 0.221,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SIM-01",
+   "test": "test_wokwi.py::test_generated_core_is_current",
+   "title": "simulation/wokwi/tcu_core.* matches the firmware sources.",
+   "result": "passed",
+   "duration": 0.039,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SIM-01",
+   "test": "test_wokwi.py::test_normal_drive",
+   "title": "MCP2515, GNSS and SIM7600 chips work with the driver code; telemetry is complete.",
+   "result": "passed",
+   "duration": 0.061,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SIM-01",
+   "test": "test_wokwi.py::test_every_slider[set 0 fault 1-U0100-87]",
+   "title": "Each fault slider leads to the expected trouble code, and the TCU recovers.",
+   "result": "passed",
+   "duration": 0.144,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SIM-01",
+   "test": "test_wokwi.py::test_every_slider[set 0 fault 2-U0121-87]",
+   "title": "Each fault slider leads to the expected trouble code, and the TCU recovers.",
+   "result": "passed",
+   "duration": 0.145,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SIM-01",
+   "test": "test_wokwi.py::test_every_slider[set 0 fault 3-U0401-81]",
+   "title": "Each fault slider leads to the expected trouble code, and the TCU recovers.",
+   "result": "passed",
+   "duration": 0.148,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SIM-01",
+   "test": "test_wokwi.py::test_every_slider[set 0 fault 4-U0073-88]",
+   "title": "Each fault slider leads to the expected trouble code, and the TCU recovers.",
+   "result": "passed",
+   "duration": 0.143,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SIM-01",
+   "test": "test_wokwi.py::test_every_slider[set 1 signal 0-B1A01-87]",
+   "title": "Each fault slider leads to the expected trouble code, and the TCU recovers.",
+   "result": "passed",
+   "duration": 0.146,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SIM-01",
+   "test": "test_wokwi.py::test_every_slider[vbat 8000-P0562-16]",
+   "title": "Each fault slider leads to the expected trouble code, and the TCU recovers.",
+   "result": "passed",
+   "duration": 0.143,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SIM-01",
+   "test": "test_wokwi.py::test_every_slider[vbat 17000-P0563-17]",
+   "title": "Each fault slider leads to the expected trouble code, and the TCU recovers.",
+   "result": "passed",
+   "duration": 0.152,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SIM-01",
+   "test": "test_wokwi.py::test_every_slider[set 2 network 0-U1A13-87]",
+   "title": "Each fault slider leads to the expected trouble code, and the TCU recovers.",
+   "result": "passed",
+   "duration": 0.151,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SIM-01",
+   "test": "test_wokwi.py::test_cloud_commands_and_sleep",
+   "title": "The command slider triggers remote diagnostics; ignition 0 leads to sleep, 2 wakes up.",
+   "result": "passed",
+   "duration": 0.34,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "SIM-01",
+   "test": "test_wokwi.py::test_diagram_is_consistent",
+   "title": "Every wire ends at an existing part and, for custom chips, at an existing pin.",
+   "result": "passed",
+   "duration": 0.001,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-01",
+   "test": "test_backend.py::test_telemetry_is_stored_once_and_missing_signals_stay_empty",
+   "title": "",
+   "result": "passed",
+   "duration": 0.003,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-01",
+   "test": "test_backend.py::test_bad_messages_are_rejected_and_leave_nothing[telemetry-{]",
+   "title": "",
+   "result": "passed",
+   "duration": 0.0,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-01",
+   "test": "test_backend.py::test_bad_messages_are_rejected_and_leave_nothing[telemetry-[]]",
+   "title": "",
+   "result": "passed",
+   "duration": 0.0,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-01",
+   "test": "test_backend.py::test_bad_messages_are_rejected_and_leave_nothing[telemetry-{}]",
+   "title": "",
+   "result": "passed",
+   "duration": 0.001,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-01",
+   "test": "test_backend.py::test_bad_messages_are_rejected_and_leave_nothing[telemetry-payload3]",
+   "title": "",
+   "result": "passed",
+   "duration": 0.0,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-01",
+   "test": "test_backend.py::test_bad_messages_are_rejected_and_leave_nothing[telemetry-payload4]",
+   "title": "",
+   "result": "passed",
+   "duration": 0.0,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-01",
+   "test": "test_backend.py::test_bad_messages_are_rejected_and_leave_nothing[status-{\"state\":\"hacked\"}]",
+   "title": "",
+   "result": "passed",
+   "duration": 0.0,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-01",
+   "test": "test_backend.py::test_bad_messages_are_rejected_and_leave_nothing[dtc-{\"dtc\":[{\"c\":\"<script>\"}]}]",
+   "title": "",
+   "result": "passed",
+   "duration": 0.0,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-01",
+   "test": "test_backend.py::test_bad_messages_are_rejected_and_leave_nothing[dtc-{\"dtc\":5}]",
+   "title": "",
+   "result": "passed",
+   "duration": 0.0,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-01",
+   "test": "test_backend.py::test_bad_messages_are_rejected_and_leave_nothing[other-{}]",
+   "title": "",
+   "result": "passed",
+   "duration": 0.0,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-01",
+   "test": "test_backend.py::test_bad_messages_are_rejected_and_leave_nothing[resp-{\"id\":\"never-sent\"}]",
+   "title": "",
+   "result": "passed",
+   "duration": 0.0,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-01",
+   "test": "test_backend.py::test_bad_messages_are_rejected_and_leave_nothing[telemetry-payload10]",
+   "title": "",
+   "result": "passed",
+   "duration": 0.0,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-02",
+   "test": "test_backend.py::test_faults_create_events_and_disappear_when_cleared",
+   "title": "",
+   "result": "passed",
+   "duration": 0.008,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-02",
+   "test": "test_backend.py::test_last_will_marks_vehicle_offline_without_changing_last_seen",
+   "title": "",
+   "result": "passed",
+   "duration": 0.003,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-03",
+   "test": "test_backend.py::test_remote_uds_round_trip",
+   "title": "",
+   "result": "passed",
+   "duration": 0.005,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-03",
+   "test": "test_backend.py::test_forbidden_or_malformed_uds_is_not_sent[1101-422]",
+   "title": "",
+   "result": "passed",
+   "duration": 0.002,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-03",
+   "test": "test_backend.py::test_forbidden_or_malformed_uds_is_not_sent[2EF190-422]",
+   "title": "",
+   "result": "passed",
+   "duration": 0.002,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-03",
+   "test": "test_backend.py::test_forbidden_or_malformed_uds_is_not_sent[zz-422]",
+   "title": "",
+   "result": "passed",
+   "duration": 0.002,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-03",
+   "test": "test_backend.py::test_forbidden_or_malformed_uds_is_not_sent[-422]",
+   "title": "",
+   "result": "passed",
+   "duration": 0.002,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-04",
+   "test": "test_backend.py::test_ota_manifest_is_signed_like_the_firmware_expects",
+   "title": "",
+   "result": "passed",
+   "duration": 0.008,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-05",
+   "test": "test_backend.py::test_access_needs_a_token",
+   "title": "",
+   "result": "passed",
+   "duration": 0.01,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": null,
+   "test": "test_backend.py::test_uds_answers_are_explained",
+   "title": "",
+   "result": "passed",
+   "duration": 0.0,
+   "measurements": [],
+   "error": null
+  },
+  {
+   "dvp": "CLD-06",
+   "test": "test_end_to_end.py::test_live_chain",
+   "title": "",
+   "result": "passed",
+   "duration": 2.608,
+   "measurements": [],
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+# Wokwi for VS Code: open this folder, build with "pio run", then F1 > "Wokwi: Start Simulator"
+[wokwi]
+version = 1
+firmware = '.pio/build/bluepill/firmware.bin'
+elf = '.pio/build/bluepill/firmware.elf'
+
+[[chip]]
+name = 'mcp2515-car'
+binary = 'chips/mcp2515-car.chip.wasm'
+
+[[chip]]
+name = 'gnss'
+binary = 'chips/gnss.chip.wasm'
+
+[[chip]]
+name = 'sim7600'
+binary = 'chips/sim7600.chip.wasm'

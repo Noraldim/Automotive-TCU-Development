@@ -1,0 +1,25 @@
+cmake_minimum_required(VERSION 3.16)
+project(tcu_sil C)
+# Host build of the TCU firmware: cmake -S . -B build && cmake --build build
+set(CMAKE_C_STANDARD 99)
+set(CMAKE_POSITION_INDEPENDENT_CODE ON)
+if(NOT CMAKE_BUILD_TYPE)
+  set(CMAKE_BUILD_TYPE Debug)
+endif()
+option(COVERAGE "gcov instrumentation" OFF)
+option(SANITIZE "address and undefined behaviour sanitizers" OFF)
+
+file(GLOB CORE Common/*.c CAN/vehicle_can.c CAN/isotp.c CAN/can_manager.c
+     GNSS/*.c LTE/*.c Diagnostics/*.c OTA/*.c App/*.c)
+add_library(tcu SHARED ${CORE} Platform/sil/port_sil.c)
+target_include_directories(tcu PUBLIC Common CAN GNSS LTE Diagnostics OTA App)
+target_compile_options(tcu PRIVATE -Wall -Wextra -Wshadow -Wconversion -Wno-sign-conversion -Wundef
+                       -Wstrict-prototypes -Wpointer-arith -Wcast-align)
+if(COVERAGE)
+  target_compile_options(tcu PRIVATE --coverage -O0)
+  target_link_options(tcu PRIVATE --coverage)
+endif()
+if(SANITIZE)
+  target_compile_options(tcu PRIVATE -fsanitize=address,undefined -fno-omit-frame-pointer)
+  target_link_options(tcu PRIVATE -fsanitize=address,undefined)
+endif()
